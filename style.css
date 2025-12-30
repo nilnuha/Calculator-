@@ -1,0 +1,34 @@
+body {
+    font-size: 15pt;
+}
+body{
+    text-align: center;
+    background: black;
+    top: 50%;
+}
+.btn{
+    margin: 15px;
+    padding: 20px;
+    font-size: 20px;
+    box-shadow: rgb(0, 0, 0.1);
+    border-radius: 20px;
+    font-size: 40px;
+    color: tomato;
+    background-color: black;
+}
+#dis{
+    padding: 30px;
+    font-size: 35px;
+    font-weight: 550;
+    border-radius: 15px;
+    text-align: right ;
+}
+.btn :hover{
+    background: none;
+}
+h1{
+    color: cyan;
+    font-family: serif;
+    border: 1px solid white;
+    border-radius: 15px;
+}

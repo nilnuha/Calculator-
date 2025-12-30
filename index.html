@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<h1>NIL'S CALCULATOR </h1>
+<div class="wrapper">
+  <form name="cal">
+  <input type="text" placeholder="0" id="dis">
+  <br>
+  <div class="btn-box">
+    <input type="button" class="btn" value="7" onclick="cal.dis.value +='7'">
+    <input type="button" class="btn" value="8" onclick="cal.dis.value +='8'">
+    <input type="button" class="btn" value="9" onclick="cal.dis.value +='9'">
+    <input type="button" class="btn mbtn" value="×" onclick="cal.dis.value +='*'">
+    <br>
+    <input type="button" class="btn" value="4" onclick="cal.dis.value +='4'">
+    <input type="button" class="btn" value="5" onclick="cal.dis.value +='5'">
+    <input type="button" class="btn" value="6" onclick="cal.dis.value +='6'">
+    <input type="button" class="btn mbtn" value="-" onclick="cal.dis.value +='-'">
+    <br>
+  <input type="button" class="btn" value="1" onclick="cal.dis.value +='1'">
+ <input type="button" class="btn" value="2" onclick="cal.dis.value +='2'">
+ <input type="button" class="btn" value="3" onclick="cal.dis.value +='3'">
+ <input type="button" class="btn mbtn" value="+" onclick="cal.dis.value +='+'">
+ <br>
+  <input type="button" class="btn cbtn" value="C" onclick="cal.dis.value =''">
+ <input type="button" class="btn" value="0" onclick="cal.dis.value +='0'">
+ <input type="button" class="btn" value="÷" onclick="cal.dis.value +='/'">
+ <input type="button" class="btn mbtn" value="=" onclick="cal.dis.value = eval(cal.dis.value)">
+  </div>
+  </form>
+</div>
+  <script src="main.js"></script>
+</body>
+</html>
